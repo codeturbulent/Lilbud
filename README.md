@@ -12,7 +12,7 @@ I've always wanted to create a solution for the frustration of losing everyday e
 - **Durable Design:** Made from high-quality, durable plastic to withstand daily wear and tear.
 - **Compact & Stylish:** 2x3 inch (5x7.5 cm) tags that complement any set of keys or backpack.
 - **User-Friendly:** Simple "Scan & Return" process for finders—no app required.
-- **Trusted Service:** Over 4,500+ orders completed with live tracking and secure payments.
+- **Simple Recovery Flow:** A finder can scan the tag and contact the owner without installing an app.
 
 ## 🛠️ Tech Stack
 This repository contains the official website for LILBUD, built with:
